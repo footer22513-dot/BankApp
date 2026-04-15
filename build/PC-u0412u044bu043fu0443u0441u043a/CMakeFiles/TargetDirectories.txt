@@ -1,0 +1,9 @@
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/untitled7.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/edit_cache.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/rebuild_cache.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/list_install_components.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/install.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/install/local.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/install/strip.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/untitled7_autogen_timestamp_deps.dir
+/Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/CMakeFiles/untitled7_autogen.dir

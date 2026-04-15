@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_untitled7_FILE /Users/nikolasgurov/untitled7/build/PC-u0412u044bu043fu0443u0441u043a/untitled7.app/Contents/MacOS/untitled7)
+set(__QT_DEPLOY_TARGET_untitled7_TYPE EXECUTABLE)
